@@ -1,10 +1,10 @@
 ## Общая статистика
-****GET /api/general_statistics
+**GET /api/general_statistics**
 
 в параметрах указать SiteID
 
 ## Ежедневная статистика
-****GET /api/daily_statistics
+**GET /api/daily_statistics**
 
 Параметры: SiteID, PersonID, DateFirst, DateLast
 
